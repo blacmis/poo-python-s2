@@ -42,3 +42,7 @@ class Equipement:
 
     def garantie_expiree(self,aujourdhui):
         return self.anciennete(aujourdhui) > self.garantie_jours
+
+
+    def a_renouveler(self, aujourdhui):
+        return self.est_en_panne() or self.garantie_expiree(aujourdhui)
