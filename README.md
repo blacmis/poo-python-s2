@@ -1,18 +1,17 @@
-# seance 2-classe et objets
+# POO Python - Séance 2
 
-## programmation oriente object avec python
+Auteur : TANGOUA ZANGUE ODIN PAVEL
 
-## Membres du groupe 
+## Ce que la classe apporte
 
--KUEKAM ZEUFACK JEAMS NAEL
--TANGOUA 
+- Tous les équipements ont la même structure. Si j'appelle `Equipement()` sans arguments, Python lève une `TypeError`, alors qu'avec un dictionnaire un équipement incomplet passait sans aucune réaction.
+- Les données et les actions sont au même endroit : `pc.changer_etat("en panne")` remplace `changer_etat(parc, "E01", "en panne")`.
+- Une faute de frappe en lecture (`pc.etatt`) donne une `AttributeError` qui nomme l'attribut inexistant.
+- L'objet sait se présenter (`__str__`, `__repr__`) et `garantie_jours` est défini une seule fois pour tous les équipements.
 
-## OBJECTIF
-Transformer le programme procedural de la seance 1 en programme orienter object avec la classe equipement
+## Ce qui reste à résoudre
 
-## Organisation du projet 
-
--equipement.py:definition de la classe equipement
--demo.py:demonstration des objects
--parc_procedural.py:programme de la seance 1
--README.md:documentation du projet
+- Une valeur absurde est acceptée : `pc.etat = "xyz"` ne provoque aucune erreur (séance 3).
+- Une faute de frappe en écriture (`pc.etta = "en panne"`) crée un nouvel attribut en silence, et `pc.etat` reste inchangé (séance 3).
+- Un ordinateur et une imprimante ne se distinguent que par un texte : il n'y a pas encore de types d'équipements distincts (séance 4).
+- Les équipements ne sont reliés à aucun autre objet, comme un utilisateur ou un service (séance 5).
